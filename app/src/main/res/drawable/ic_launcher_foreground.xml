@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bordo caldo piatto/ciotola -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M28,52h52v5h-52z" />
+    <!-- Ciotola bianca -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,57a24,22 0 0,0 48,0z" />
+    <!-- Linee vapore -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M42,35v10M54,31v14M66,35v10" />
+</vector>
